@@ -1,0 +1,4 @@
+esp32_forwarder/secrets.h
+server/wildlife.db
+__pycache__/
+.venv/
