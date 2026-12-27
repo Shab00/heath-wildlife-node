@@ -237,7 +237,7 @@ void endEvent(bool tooLong) {
            "{\"type\":\"event\",\"dur\":%lu,\"min\":%d,\"mean\":%d,\"n\":%d,\"dir\":\"%s\",\"light\":%d,\"base\":%d,\"long\":%d}",
            dur, evMin, mean, evN, dir, lightLevel(), baselineCm, tooLong ? 1 : 0);
   send(buf);
-  if (chirp) beep(60);
+  if (chirp) beep(500);
   updateLcd();
 
   if (tooLong) calibrate();  // something parked in the beam: re-learn the scene
