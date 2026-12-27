@@ -22,3 +22,5 @@ server:
 
 ports:
 	arduino-cli board list
+
+.PHONY: uno esp mon-uno mon-esp server ports
