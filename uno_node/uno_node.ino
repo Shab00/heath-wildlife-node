@@ -63,7 +63,7 @@ const int MIN_LIGHT                  = 60;     // too dark below this for shadow
 
 // Elegoo kit remote (NEC) command codes for IRremote v4
 const uint8_t IR_POWER = 0x45;
-const uint8_t IR_0 = 0x16, IR_1 = 0x0C, IR_2 = 0x18, IR_3 = 0x5E, IR_4 = 0x08, IR_5 = 0x1C;
+const uint8_t IR_0 = 0x16, IR_1 = 0x40, IR_2 = 0x18, IR_3 = 0x5E, IR_4 = 0x08, IR_5 = 0x1C;
 
 // ---------------- Objects + state ----------------
 DHT dht(PIN_DHT, DHT11);
